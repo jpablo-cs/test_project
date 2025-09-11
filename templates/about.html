@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+
+{% block title %}About - Python Web App{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header bg-gradient-primary text-white py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h1 class="display-4 fw-bold mb-3">About Us</h1>
+                <p class="lead">Learn more about our mission and the technology behind our web application</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Content -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-5">
+                        <h2 class="h3 mb-4">Our Mission</h2>
+                        <p class="lead text-muted mb-4">
+                            We are passionate about creating modern, efficient, and user-friendly web applications using Python and cutting-edge web technologies.
+                        </p>
+                        
+                        <h3 class="h4 mb-3">Technology Stack</h3>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center">
+                                    <i class="fab fa-python text-primary fa-2x me-3"></i>
+                                    <div>
+                                        <h6 class="mb-1">Python & Flask</h6>
+                                        <small class="text-muted">Backend framework</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center">
+                                    <i class="fab fa-html5 text-danger fa-2x me-3"></i>
+                                    <div>
+                                        <h6 class="mb-1">HTML5 & CSS3</h6>
+                                        <small class="text-muted">Frontend structure</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center">
+                                    <i class="fab fa-bootstrap text-purple fa-2x me-3"></i>
+                                    <div>
+                                        <h6 class="mb-1">Bootstrap 5</h6>
+                                        <small class="text-muted">UI framework</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center">
+                                    <i class="fab fa-js-square text-warning fa-2x me-3"></i>
+                                    <div>
+                                        <h6 class="mb-1">JavaScript</h6>
+                                        <small class="text-muted">Interactive features</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h3 class="h4 mb-3">Key Features</h3>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <i class="fas fa-check text-success me-2"></i>
+                                <strong>Responsive Design:</strong> Works perfectly on all devices and screen sizes
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check text-success me-2"></i>
+                                <strong>Modern UI/UX:</strong> Clean, intuitive interface with smooth animations
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check text-success me-2"></i>
+                                <strong>Fast Performance:</strong> Optimized for speed and efficiency
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check text-success me-2"></i>
+                                <strong>Scalable Architecture:</strong> Built to grow with your needs
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check text-success me-2"></i>
+                                <strong>Security First:</strong> Implementing best practices for data protection
+                            </li>
+                        </ul>
+
+                        <div class="mt-5 text-center">
+                            <a href="{{ url_for('contact') }}" class="btn btn-primary btn-lg">
+                                <i class="fas fa-envelope me-2"></i>Get in Touch
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-4 fw-bold text-primary mb-2">100+</h3>
+                    <p class="text-muted mb-0">Happy Users</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-4 fw-bold text-success mb-2">99.9%</h3>
+                    <p class="text-muted mb-0">Uptime</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-4 fw-bold text-info mb-2">24/7</h3>
+                    <p class="text-muted mb-0">Support</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-4 fw-bold text-warning mb-2">5★</h3>
+                    <p class="text-muted mb-0">Rating</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
