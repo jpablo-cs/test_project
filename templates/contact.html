@@ -1,0 +1,217 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - Python Web App{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header bg-gradient-primary text-white py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h1 class="display-4 fw-bold mb-3">Contact Us</h1>
+                <p class="lead">Get in touch with our team. We'd love to hear from you!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Content -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-5">
+                        <div class="row">
+                            <!-- Contact Form -->
+                            <div class="col-md-8">
+                                <h3 class="h4 mb-4">Send us a Message</h3>
+                                <form id="contactForm">
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label">Full Name</label>
+                                        <input type="text" class="form-control" id="name" name="name" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" name="email" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="subject" class="form-label">Subject</label>
+                                        <input type="text" class="form-control" id="subject" name="subject" required>
+                                    </div>
+                                    <div class="mb-4">
+                                        <label for="message" class="form-label">Message</label>
+                                        <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </form>
+                                
+                                <!-- Success/Error Messages -->
+                                <div id="messageAlert" class="alert mt-3" style="display: none;">
+                                    <span id="messageText"></span>
+                                </div>
+                            </div>
+                            
+                            <!-- Contact Info -->
+                            <div class="col-md-4">
+                                <h3 class="h4 mb-4">Contact Information</h3>
+                                
+                                <div class="contact-info mb-4">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="fas fa-map-marker-alt text-primary fa-lg me-3 mt-1"></i>
+                                        <div>
+                                            <h6 class="mb-1">Address</h6>
+                                            <p class="text-muted mb-0 small">
+                                                123 Web Development St<br>
+                                                Tech City, TC 12345
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="fas fa-phone text-primary fa-lg me-3 mt-1"></i>
+                                        <div>
+                                            <h6 class="mb-1">Phone</h6>
+                                            <p class="text-muted mb-0 small">+1 (555) 123-4567</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="fas fa-envelope text-primary fa-lg me-3 mt-1"></i>
+                                        <div>
+                                            <h6 class="mb-1">Email</h6>
+                                            <p class="text-muted mb-0 small">info@pythonwebapp.com</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="d-flex align-items-start">
+                                        <i class="fas fa-clock text-primary fa-lg me-3 mt-1"></i>
+                                        <div>
+                                            <h6 class="mb-1">Business Hours</h6>
+                                            <p class="text-muted mb-0 small">
+                                                Mon - Fri: 9:00 AM - 6:00 PM<br>
+                                                Sat: 10:00 AM - 4:00 PM
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Social Links -->
+                                <div class="social-links">
+                                    <h6 class="mb-3">Follow Us</h6>
+                                    <div class="d-flex gap-3">
+                                        <a href="#" class="btn btn-outline-primary btn-sm">
+                                            <i class="fab fa-twitter"></i>
+                                        </a>
+                                        <a href="#" class="btn btn-outline-primary btn-sm">
+                                            <i class="fab fa-facebook"></i>
+                                        </a>
+                                        <a href="#" class="btn btn-outline-primary btn-sm">
+                                            <i class="fab fa-linkedin"></i>
+                                        </a>
+                                        <a href="#" class="btn btn-outline-primary btn-sm">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="h3 text-center mb-5">Frequently Asked Questions</h2>
+                
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                How do I get started with this web application?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Simply navigate through the different sections using the menu. You can start by exploring the home page, learn more about us in the about section, or get in touch through our contact form.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                What technologies are used in this project?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                This web application is built using Python with the Flask framework for the backend, HTML5 and CSS3 for structure and styling, Bootstrap 5 for responsive design, and JavaScript for interactive features.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                Is this application mobile-friendly?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes! This application is fully responsive and works perfectly on all devices including smartphones, tablets, and desktop computers. The design adapts to different screen sizes automatically.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const formData = new FormData(this);
+    const alertDiv = document.getElementById('messageAlert');
+    const messageText = document.getElementById('messageText');
+    
+    fetch('{{ url_for("contact") }}', {
+        method: 'POST',
+        body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            alertDiv.className = 'alert alert-success mt-3';
+            messageText.textContent = data.message;
+            document.getElementById('contactForm').reset();
+        } else {
+            alertDiv.className = 'alert alert-danger mt-3';
+            messageText.textContent = 'There was an error sending your message. Please try again.';
+        }
+        alertDiv.style.display = 'block';
+        
+        // Scroll to the alert
+        alertDiv.scrollIntoView({ behavior: 'smooth' });
+    })
+    .catch(error => {
+        alertDiv.className = 'alert alert-danger mt-3';
+        messageText.textContent = 'There was an error sending your message. Please try again.';
+        alertDiv.style.display = 'block';
+        alertDiv.scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+{% endblock %}
